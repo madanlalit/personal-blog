@@ -1,14 +1,50 @@
 {
-  "lastUpdated": 1794852304812,
+  "lastUpdated": 1795463802188,
   "repos": [
     {
       "id": "STARRED-01",
+      "name": "ARTEX",
+      "fullName": "BaaRai/ARTEX",
+      "description": "ARTEX - AI autonomous penetration testing system (English translation; upstream: Autumn-27/ARTEX, AGPL-3.0)",
+      "language": "Go",
+      "stars": 17489,
+      "forks": 6491,
+      "url": "https://github.com/BaaRai/ARTEX",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "react",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "owner": {
+        "login": "BaaRai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/130491490?v=4"
+      }
+    },
+    {
+      "id": "STARRED-02",
       "name": "Plume_Launcher",
       "fullName": "aradhyas8/Plume_Launcher",
-      "description": "🪶 A lightweight, ad-free launcher for Android TV and Google TV. 0.4 MB, no tracking, no ads. Downloader code: 2125356",
+      "description": "🪶 A lightweight, ad-free launcher for Android TV and Google TV. No tracking, no ads. Downloader code: 2125356",
       "language": "Kotlin",
-      "stars": 377,
-      "forks": 52,
+      "stars": 400,
+      "forks": 60,
       "url": "https://github.com/aradhyas8/Plume_Launcher",
       "topics": [],
       "owner": {
@@ -17,13 +53,13 @@
       }
     },
     {
-      "id": "STARRED-02",
+      "id": "STARRED-03",
       "name": "Paradev",
       "fullName": "ParadevAI/Paradev",
       "description": "Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions.",
       "language": "TypeScript",
-      "stars": 16333,
-      "forks": 1465,
+      "stars": 16517,
+      "forks": 1489,
       "url": "https://github.com/ParadevAI/Paradev",
       "topics": [
         "ade",
@@ -53,13 +89,13 @@
       }
     },
     {
-      "id": "STARRED-03",
+      "id": "STARRED-04",
       "name": "YubiKey-Guide",
       "fullName": "drduh/YubiKey-Guide",
       "description": "Community guide to using YubiKey for GnuPG and SSH - protect secrets with hardware crypto.",
       "language": "HTML",
-      "stars": 13100,
-      "forks": 1252,
+      "stars": 13107,
+      "forks": 1251,
       "url": "https://github.com/drduh/YubiKey-Guide",
       "topics": [
         "ed25519",
@@ -89,13 +125,13 @@
       }
     },
     {
-      "id": "STARRED-04",
+      "id": "STARRED-05",
       "name": "multica",
       "fullName": "multica-ai/multica",
       "description": "Make humans and AI agents work as one team — open-source and self-hostable.",
       "language": "Go",
-      "stars": 56343,
-      "forks": 7429,
+      "stars": 57545,
+      "forks": 7555,
       "url": "https://github.com/multica-ai/multica",
       "topics": [],
       "owner": {
@@ -104,13 +140,13 @@
       }
     },
     {
-      "id": "STARRED-05",
+      "id": "STARRED-06",
       "name": "MacNativeGames",
       "fullName": "ly05010419/MacNativeGames",
       "description": "Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.",
       "language": "C",
-      "stars": 7928,
-      "forks": 1175,
+      "stars": 8226,
+      "forks": 1216,
       "url": "https://github.com/ly05010419/MacNativeGames",
       "topics": [
         "apple-silicon",
@@ -132,13 +168,13 @@
       }
     },
     {
-      "id": "STARRED-06",
+      "id": "STARRED-07",
       "name": "Flow-Desktop",
       "fullName": "Flow-Tube/Flow-Desktop",
       "description": "A modern, feature-rich YouTube  and YouTube  Music client with local recommendation for Desktop built with Rust and Tauri",
       "language": "TypeScript",
-      "stars": 267,
-      "forks": 23,
+      "stars": 307,
+      "forks": 25,
       "url": "https://github.com/Flow-Tube/Flow-Desktop",
       "topics": [
         "flow",
@@ -158,12 +194,12 @@
       }
     },
     {
-      "id": "STARRED-07",
+      "id": "STARRED-08",
       "name": "runs-on",
       "fullName": "runs-on/runs-on",
       "description": "Self-hosted GitHub Actions runners made simple. For AWS. 10x cheaper, up to 2x faster, and unlimited caching. Best alternative to Actions Runner Controller.",
       "language": "Unknown",
-      "stars": 1419,
+      "stars": 1428,
       "forks": 52,
       "url": "https://github.com/runs-on/runs-on",
       "topics": [
@@ -187,13 +223,13 @@
       }
     },
     {
-      "id": "STARRED-08",
+      "id": "STARRED-09",
       "name": "sdk-python",
       "fullName": "restatedev/sdk-python",
       "description": "Restate SDK for Python",
       "language": "Python",
       "stars": 85,
-      "forks": 32,
+      "forks": 34,
       "url": "https://github.com/restatedev/sdk-python",
       "topics": [
         "agents",
@@ -208,13 +244,13 @@
       }
     },
     {
-      "id": "STARRED-09",
+      "id": "STARRED-10",
       "name": "sdk-python",
       "fullName": "temporalio/sdk-python",
       "description": "Temporal Python SDK",
       "language": "Python",
-      "stars": 1252,
-      "forks": 294,
+      "stars": 1253,
+      "forks": 300,
       "url": "https://github.com/temporalio/sdk-python",
       "topics": [
         "durable-execution",
@@ -230,13 +266,13 @@
       }
     },
     {
-      "id": "STARRED-10",
+      "id": "STARRED-11",
       "name": "browser",
       "fullName": "lightpanda-io/browser",
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
-      "stars": 42140,
-      "forks": 2123,
+      "stars": 42417,
+      "forks": 2147,
       "url": "https://github.com/lightpanda-io/browser",
       "topics": [
         "browser",
@@ -254,13 +290,13 @@
       }
     },
     {
-      "id": "STARRED-11",
+      "id": "STARRED-12",
       "name": "ghidra",
       "fullName": "NationalSecurityAgency/ghidra",
       "description": "Ghidra is a software reverse engineering (SRE) framework",
       "language": "Java",
-      "stars": 100312,
-      "forks": 11405,
+      "stars": 101099,
+      "forks": 11491,
       "url": "https://github.com/NationalSecurityAgency/ghidra",
       "topics": [
         "disassembler",
@@ -273,13 +309,13 @@
       }
     },
     {
-      "id": "STARRED-12",
+      "id": "STARRED-13",
       "name": "rea",
       "fullName": "morluto/rea",
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
       "language": "TypeScript",
-      "stars": 463675,
-      "forks": 113487,
+      "stars": 475386,
+      "forks": 115854,
       "url": "https://github.com/morluto/rea",
       "topics": [
         "agent-skills",
@@ -309,13 +345,13 @@
       }
     },
     {
-      "id": "STARRED-13",
+      "id": "STARRED-14",
       "name": "PiG",
       "fullName": "MichaelKinsy/PiG",
       "description": "PiG (Pi in Go) is a faithful Go port of upstream Pi, the TypeScript codebase behind the Pi coding agent. It is a parity-bound translation, not a rewrite: upstream behavior is the contract, and Go is the implementation language.",
       "language": "Go",
-      "stars": 873,
-      "forks": 78,
+      "stars": 893,
+      "forks": 82,
       "url": "https://github.com/MichaelKinsy/PiG",
       "topics": [
         "ai-agent",
@@ -331,13 +367,13 @@
       }
     },
     {
-      "id": "STARRED-14",
+      "id": "STARRED-15",
       "name": "learn-claude-code",
       "fullName": "shareAI-lab/learn-claude-code",
       "description": "Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1",
       "language": "Python",
-      "stars": 80483,
-      "forks": 12873,
+      "stars": 80797,
+      "forks": 12889,
       "url": "https://github.com/shareAI-lab/learn-claude-code",
       "topics": [
         "agent",
@@ -357,13 +393,13 @@
       }
     },
     {
-      "id": "STARRED-15",
+      "id": "STARRED-16",
       "name": "paperclip",
       "fullName": "paperclipai/paperclip",
       "description": "The open-source app everyone uses to manage agents at work",
       "language": "TypeScript",
-      "stars": 114303,
-      "forks": 18951,
+      "stars": 116251,
+      "forks": 19308,
       "url": "https://github.com/paperclipai/paperclip",
       "topics": [
         "acpx",
@@ -393,13 +429,13 @@
       }
     },
     {
-      "id": "STARRED-16",
+      "id": "STARRED-17",
       "name": "ai-system-design",
       "fullName": "amitshekhariitbhu/ai-system-design",
       "description": "AI System Design - Learn how to design AI systems built on LLMs, RAG, and AI Agents step by step.",
       "language": "Markdown",
-      "stars": 884,
-      "forks": 139,
+      "stars": 1079,
+      "forks": 168,
       "url": "https://github.com/amitshekhariitbhu/ai-system-design",
       "topics": [
         "ai",
@@ -419,13 +455,13 @@
       }
     },
     {
-      "id": "STARRED-17",
+      "id": "STARRED-18",
       "name": "plane",
       "fullName": "makeplane/plane",
       "description": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
       "language": "TypeScript",
-      "stars": 62531,
-      "forks": 6420,
+      "stars": 63038,
+      "forks": 6506,
       "url": "https://github.com/makeplane/plane",
       "topics": [
         "boards",
@@ -455,12 +491,12 @@
       }
     },
     {
-      "id": "STARRED-18",
+      "id": "STARRED-19",
       "name": "potpie",
       "fullName": "potpie-ai/potpie",
       "description": "Context Graph for AI Native SDLC",
       "language": "Python",
-      "stars": 5802,
+      "stars": 5801,
       "forks": 697,
       "url": "https://github.com/potpie-ai/potpie",
       "topics": [
@@ -481,13 +517,13 @@
       }
     },
     {
-      "id": "STARRED-19",
+      "id": "STARRED-20",
       "name": "requests",
       "fullName": "psf/requests",
       "description": "A simple, yet elegant, HTTP library.",
       "language": "Python",
-      "stars": 54714,
-      "forks": 10862,
+      "stars": 54743,
+      "forks": 10924,
       "url": "https://github.com/psf/requests",
       "topics": [
         "client",
@@ -505,13 +541,13 @@
       }
     },
     {
-      "id": "STARRED-20",
+      "id": "STARRED-21",
       "name": "kev",
       "fullName": "jaredpalmer/kev",
       "description": "Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own",
       "language": "Python",
-      "stars": 10013,
-      "forks": 687,
+      "stars": 10092,
+      "forks": 691,
       "url": "https://github.com/jaredpalmer/kev",
       "topics": [
         "decision-model",
@@ -524,13 +560,13 @@
       }
     },
     {
-      "id": "STARRED-21",
+      "id": "STARRED-22",
       "name": "laya",
       "fullName": "NandhaKishorM/laya",
       "description": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.",
       "language": "Python",
-      "stars": 35597,
-      "forks": 3195,
+      "stars": 35846,
+      "forks": 3210,
       "url": "https://github.com/NandhaKishorM/laya",
       "topics": [
         "calibration",
@@ -553,13 +589,13 @@
       }
     },
     {
-      "id": "STARRED-22",
+      "id": "STARRED-23",
       "name": "psutil",
       "fullName": "giampaolo/psutil",
       "description": "Cross-platform lib for process and system monitoring in Python",
       "language": "Python",
-      "stars": 11324,
-      "forks": 1538,
+      "stars": 11333,
+      "forks": 1539,
       "url": "https://github.com/giampaolo/psutil",
       "topics": [
         "cpu",
@@ -578,13 +614,13 @@
       }
     },
     {
-      "id": "STARRED-23",
+      "id": "STARRED-24",
       "name": "ZCode",
       "fullName": "zai-org/ZCode",
       "description": "Z.ai's coding agent harness. Powerful, intelligent, extensible.",
       "language": "TypeScript",
-      "stars": 8712,
-      "forks": 2727,
+      "stars": 8867,
+      "forks": 2772,
       "url": "https://github.com/zai-org/ZCode",
       "topics": [],
       "owner": {
@@ -593,13 +629,13 @@
       }
     },
     {
-      "id": "STARRED-24",
+      "id": "STARRED-25",
       "name": "open-pencil",
       "fullName": "open-pencil/open-pencil",
       "description": "AI-native design editor. Open-source Figma alternative.",
       "language": "TypeScript",
-      "stars": 9881,
-      "forks": 1072,
+      "stars": 10062,
+      "forks": 1098,
       "url": "https://github.com/open-pencil/open-pencil",
       "topics": [
         "ai",
@@ -618,13 +654,13 @@
       }
     },
     {
-      "id": "STARRED-25",
+      "id": "STARRED-26",
       "name": "openbot",
       "fullName": "nightly-labs/openbot",
       "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
       "language": "TypeScript",
-      "stars": 8193,
-      "forks": 806,
+      "stars": 10064,
+      "forks": 981,
       "url": "https://github.com/nightly-labs/openbot",
       "topics": [
         "ai-agents",
@@ -642,13 +678,13 @@
       }
     },
     {
-      "id": "STARRED-26",
+      "id": "STARRED-27",
       "name": "OpenBot",
       "fullName": "CopilotKit/OpenBot",
-      "description": "Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.",
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
       "language": "TypeScript",
-      "stars": 12550,
-      "forks": 1555,
+      "stars": 13292,
+      "forks": 1658,
       "url": "https://github.com/CopilotKit/OpenBot",
       "topics": [
         "ag-ui",
@@ -665,13 +701,13 @@
       }
     },
     {
-      "id": "STARRED-27",
+      "id": "STARRED-28",
       "name": "hypothesis",
       "fullName": "HypothesisWorks/hypothesis",
       "description": "The property-based testing library for Python",
       "language": "Python",
-      "stars": 9173,
-      "forks": 702,
+      "stars": 9225,
+      "forks": 706,
       "url": "https://github.com/HypothesisWorks/hypothesis",
       "topics": [
         "fuzzing",
@@ -685,13 +721,13 @@
       }
     },
     {
-      "id": "STARRED-28",
+      "id": "STARRED-29",
       "name": "cua",
       "fullName": "trycua/cua",
       "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
       "language": "Rust",
-      "stars": 32446,
-      "forks": 2442,
+      "stars": 32828,
+      "forks": 2488,
       "url": "https://github.com/trycua/cua",
       "topics": [
         "agent",
@@ -719,13 +755,13 @@
       }
     },
     {
-      "id": "STARRED-29",
+      "id": "STARRED-30",
       "name": "experiential",
       "fullName": "experientiallabs/experiential",
       "description": "Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models. It learns from your traffic to cut costs, recommend better models, and train a specialized model you own.",
       "language": "Python",
-      "stars": 17260,
-      "forks": 311,
+      "stars": 18519,
+      "forks": 325,
       "url": "https://github.com/experientiallabs/experiential",
       "topics": [],
       "owner": {
@@ -734,7 +770,7 @@
       }
     },
     {
-      "id": "STARRED-30",
+      "id": "STARRED-31",
       "name": "use-conifer",
       "fullName": "ConiferKit/use-conifer",
       "description": "The Conifer SDK — one gateway for cloud, local, and BYOK inference, with exact per-call cost receipts. TypeScript + Python + MCP.",
@@ -759,13 +795,13 @@
       }
     },
     {
-      "id": "STARRED-31",
+      "id": "STARRED-32",
       "name": "OpenMausBot",
       "fullName": "milind-soni/OpenMausBot",
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "language": "TypeScript",
-      "stars": 24100,
-      "forks": 3343,
+      "stars": 27146,
+      "forks": 3868,
       "url": "https://github.com/milind-soni/OpenMausBot",
       "topics": [
         "ai-agents",
@@ -786,13 +822,13 @@
       }
     },
     {
-      "id": "STARRED-32",
+      "id": "STARRED-33",
       "name": "minimax-code",
       "fullName": "MiniMax-AI/minimax-code",
       "description": "An open-source coding agent for your terminal, powered by MiniMax.",
       "language": "TypeScript",
-      "stars": 2253,
-      "forks": 295,
+      "stars": 2273,
+      "forks": 304,
       "url": "https://github.com/MiniMax-AI/minimax-code",
       "topics": [
         "coding-agents",
@@ -805,13 +841,13 @@
       }
     },
     {
-      "id": "STARRED-33",
+      "id": "STARRED-34",
       "name": "Kvaesitso",
       "fullName": "MM2-0/Kvaesitso",
       "description": "A search-focused Android launcher",
       "language": "Kotlin",
-      "stars": 5393,
-      "forks": 294,
+      "stars": 5414,
+      "forks": 303,
       "url": "https://github.com/MM2-0/Kvaesitso",
       "topics": [
         "android",
@@ -825,13 +861,13 @@
       }
     },
     {
-      "id": "STARRED-34",
+      "id": "STARRED-35",
       "name": "encore",
       "fullName": "encoredev/encore",
       "description": "Infrastructure orchestration from local to your cloud",
       "language": "Go",
-      "stars": 12718,
-      "forks": 660,
+      "stars": 12736,
+      "forks": 663,
       "url": "https://github.com/encoredev/encore",
       "topics": [
         "aws",
@@ -858,12 +894,12 @@
       }
     },
     {
-      "id": "STARRED-35",
+      "id": "STARRED-36",
       "name": "pdfcn",
       "fullName": "shadcn-labs/pdfcn",
       "description": "Beautiful pdf components, built on Takumi and Forme. 100% Free, Zero config, one command setup.",
       "language": "TypeScript",
-      "stars": 3176,
+      "stars": 3217,
       "forks": 154,
       "url": "https://github.com/shadcn-labs/pdfcn",
       "topics": [
@@ -886,13 +922,13 @@
       }
     },
     {
-      "id": "STARRED-36",
+      "id": "STARRED-37",
       "name": "cybergym",
       "fullName": "sunblaze-ucb/cybergym",
       "description": "CyberGym is a large-scale, high-quality cybersecurity evaluation framework designed to rigorously assess the capabilities of AI agents on real-world vulnerability analysis tasks.",
       "language": "Python",
-      "stars": 1043,
-      "forks": 123,
+      "stars": 1055,
+      "forks": 126,
       "url": "https://github.com/sunblaze-ucb/cybergym",
       "topics": [],
       "owner": {
@@ -901,13 +937,13 @@
       }
     },
     {
-      "id": "STARRED-37",
+      "id": "STARRED-38",
       "name": "yt-dlp",
       "fullName": "yt-dlp/yt-dlp",
       "description": "A feature-rich command-line audio/video downloader",
       "language": "Python",
-      "stars": 208352,
-      "forks": 18383,
+      "stars": 210194,
+      "forks": 18594,
       "url": "https://github.com/yt-dlp/yt-dlp",
       "topics": [
         "cli",
@@ -924,13 +960,13 @@
       }
     },
     {
-      "id": "STARRED-38",
+      "id": "STARRED-39",
       "name": "nitter",
       "fullName": "zedeus/nitter",
       "description": "Alternative Twitter front-end",
       "language": "Nim",
-      "stars": 14454,
-      "forks": 1388,
+      "stars": 14456,
+      "forks": 1389,
       "url": "https://github.com/zedeus/nitter",
       "topics": [
         "nim",
@@ -945,13 +981,13 @@
       }
     },
     {
-      "id": "STARRED-39",
+      "id": "STARRED-40",
       "name": "fff",
       "fullName": "dmtrKovalenko/fff",
       "description": "The fastest and the most accurate file search SDK for AI agents, Neovim, Rust, C,  Python, Bun and NodeJS",
       "language": "Rust",
-      "stars": 11255,
-      "forks": 481,
+      "stars": 11250,
+      "forks": 482,
       "url": "https://github.com/dmtrKovalenko/fff",
       "topics": [
         "bun",
@@ -972,13 +1008,13 @@
       }
     },
     {
-      "id": "STARRED-40",
+      "id": "STARRED-41",
       "name": "Recordly",
       "fullName": "webadderallorg/Recordly",
       "description": "Create polished demo videos without editing skills. Mac/Windows/Linux",
       "language": "TypeScript",
-      "stars": 36923,
-      "forks": 3038,
+      "stars": 37316,
+      "forks": 3085,
       "url": "https://github.com/webadderallorg/Recordly",
       "topics": [
         "electron",
@@ -996,13 +1032,13 @@
       }
     },
     {
-      "id": "STARRED-41",
+      "id": "STARRED-42",
       "name": "harbor",
       "fullName": "harbor-framework/harbor",
       "description": "Framework for evaluating and improving agents ",
       "language": "Python",
-      "stars": 7103,
-      "forks": 2217,
+      "stars": 7365,
+      "forks": 2282,
       "url": "https://github.com/harbor-framework/harbor",
       "topics": [
         "evals",
@@ -1015,13 +1051,13 @@
       }
     },
     {
-      "id": "STARRED-42",
+      "id": "STARRED-43",
       "name": "harbor",
       "fullName": "goharbor/harbor",
-      "description": "An open source trusted cloud native registry project that stores, signs, and scans content.",
+      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
       "language": "Go",
-      "stars": 29739,
-      "forks": 5426,
+      "stars": 29787,
+      "forks": 5433,
       "url": "https://github.com/goharbor/harbor",
       "topics": [
         "cloud-native",
@@ -1043,13 +1079,13 @@
       }
     },
     {
-      "id": "STARRED-43",
+      "id": "STARRED-44",
       "name": "litellm",
       "fullName": "BerriAI/litellm",
       "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
       "language": "Python",
-      "stars": 63350,
-      "forks": 13326,
+      "stars": 63774,
+      "forks": 13499,
       "url": "https://github.com/BerriAI/litellm",
       "topics": [
         "ai-gateway",
@@ -1075,13 +1111,13 @@
       }
     },
     {
-      "id": "STARRED-44",
+      "id": "STARRED-45",
       "name": "ui-ux-pro-max-skill",
       "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stars": 150328,
-      "forks": 15893,
+      "stars": 153219,
+      "forks": 16157,
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "topics": [
         "ai-skills",
@@ -1110,13 +1146,13 @@
       }
     },
     {
-      "id": "STARRED-45",
+      "id": "STARRED-46",
       "name": "react",
       "fullName": "react/react",
       "description": "The library for web and native user interfaces.",
       "language": "JavaScript",
-      "stars": 252654,
-      "forks": 52743,
+      "stars": 252804,
+      "forks": 51803,
       "url": "https://github.com/react/react",
       "topics": [
         "declarative",
@@ -1132,13 +1168,13 @@
       }
     },
     {
-      "id": "STARRED-46",
+      "id": "STARRED-47",
       "name": "tldraw",
       "fullName": "tldraw/tldraw",
       "description": "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.",
       "language": "TypeScript",
-      "stars": 51438,
-      "forks": 3608,
+      "stars": 51546,
+      "forks": 3615,
       "url": "https://github.com/tldraw/tldraw",
       "topics": [
         "canvas",
@@ -1160,13 +1196,13 @@
       }
     },
     {
-      "id": "STARRED-47",
+      "id": "STARRED-48",
       "name": "material-ui",
       "fullName": "mui/material-ui",
       "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
       "language": "JavaScript",
-      "stars": 99345,
-      "forks": 32489,
+      "stars": 99388,
+      "forks": 32456,
       "url": "https://github.com/mui/material-ui",
       "topics": [
         "design-system",
@@ -1181,13 +1217,13 @@
       }
     },
     {
-      "id": "STARRED-48",
+      "id": "STARRED-49",
       "name": "trio",
       "fullName": "python-trio/trio",
       "description": "Trio – a friendly Python library for async concurrency and I/O",
       "language": "Python",
-      "stars": 7365,
-      "forks": 477,
+      "stars": 7367,
+      "forks": 480,
       "url": "https://github.com/python-trio/trio",
       "topics": [
         "async",
@@ -1204,13 +1240,13 @@
       }
     },
     {
-      "id": "STARRED-49",
+      "id": "STARRED-50",
       "name": "zvec-grep",
       "fullName": "zvec-ai/zvec-grep",
       "description": "Local-first search across your workspace, built for humans and AI agents.",
       "language": "Rust",
-      "stars": 4342,
-      "forks": 268,
+      "stars": 4374,
+      "forks": 271,
       "url": "https://github.com/zvec-ai/zvec-grep",
       "topics": [
         "ai-agents",
@@ -1230,13 +1266,13 @@
       }
     },
     {
-      "id": "STARRED-50",
+      "id": "STARRED-51",
       "name": "semantic-router",
       "fullName": "vllm-project/semantic-router",
       "description": "An open, programmable decision layer for models and compute.",
       "language": "Go",
-      "stars": 6486,
-      "forks": 1125,
+      "stars": 6521,
+      "forks": 1148,
       "url": "https://github.com/vllm-project/semantic-router",
       "topics": [
         "ai-gateway",
@@ -1257,13 +1293,13 @@
       }
     },
     {
-      "id": "STARRED-51",
+      "id": "STARRED-52",
       "name": "progit2",
       "fullName": "progit/progit2",
       "description": "Pro Git 2nd Edition",
       "language": "CSS",
-      "stars": 6628,
-      "forks": 2127,
+      "stars": 6635,
+      "forks": 2130,
       "url": "https://github.com/progit/progit2",
       "topics": [
         "asciidoc",
@@ -1277,13 +1313,13 @@
       }
     },
     {
-      "id": "STARRED-52",
+      "id": "STARRED-53",
       "name": "SideScreen",
       "fullName": "tranvuongquocdat/SideScreen",
       "description": "No description available",
       "language": "Swift",
-      "stars": 1275,
-      "forks": 173,
+      "stars": 1285,
+      "forks": 175,
       "url": "https://github.com/tranvuongquocdat/SideScreen",
       "topics": [],
       "owner": {
@@ -1292,13 +1328,13 @@
       }
     },
     {
-      "id": "STARRED-53",
+      "id": "STARRED-54",
       "name": "grok-bot-0.18-reconstructed",
       "fullName": "b-nnett/grok-bot-0.18-reconstructed",
       "description": "Unofficial source-oriented reconstruction and extension of Grok Bot 0.18.0 for macOS",
       "language": "TypeScript",
-      "stars": 3563,
-      "forks": 3691,
+      "stars": 3567,
+      "forks": 3692,
       "url": "https://github.com/b-nnett/grok-bot-0.18-reconstructed",
       "topics": [],
       "owner": {
@@ -1307,13 +1343,13 @@
       }
     },
     {
-      "id": "STARRED-54",
+      "id": "STARRED-55",
       "name": "pocket-tts",
       "fullName": "kyutai-labs/pocket-tts",
       "description": "A TTS that fits in your CPU (and pocket)",
       "language": "Python",
-      "stars": 10316,
-      "forks": 1106,
+      "stars": 10389,
+      "forks": 1116,
       "url": "https://github.com/kyutai-labs/pocket-tts",
       "topics": [],
       "owner": {
@@ -1322,13 +1358,13 @@
       }
     },
     {
-      "id": "STARRED-55",
+      "id": "STARRED-56",
       "name": "rome",
       "fullName": "rome-os/rome",
       "description": "A compounding agent OS for recursive agents. Also an open source alternative to Grok Bot and Meta's Muse.",
       "language": "TypeScript",
-      "stars": 905,
-      "forks": 69,
+      "stars": 931,
+      "forks": 71,
       "url": "https://github.com/rome-os/rome",
       "topics": [
         "agent",
@@ -1351,13 +1387,13 @@
       }
     },
     {
-      "id": "STARRED-56",
+      "id": "STARRED-57",
       "name": "orca",
       "fullName": "stablyai/orca",
-      "description": "Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 126598,
-      "forks": 8030,
+      "stars": 134324,
+      "forks": 8585,
       "url": "https://github.com/stablyai/orca",
       "topics": [
         "agent-ide",
@@ -1387,13 +1423,13 @@
       }
     },
     {
-      "id": "STARRED-57",
+      "id": "STARRED-58",
       "name": "openwhispr",
       "fullName": "OpenWhispr/openwhispr",
       "description": "Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform.",
       "language": "JavaScript",
-      "stars": 11678,
-      "forks": 1540,
+      "stars": 12109,
+      "forks": 1611,
       "url": "https://github.com/OpenWhispr/openwhispr",
       "topics": [
         "ai",
@@ -1418,13 +1454,13 @@
       }
     },
     {
-      "id": "STARRED-58",
+      "id": "STARRED-59",
       "name": "paseo",
       "fullName": "getpaseo/paseo",
       "description": "Orchestrate multiple coding agents from desktop and mobile",
       "language": "TypeScript",
-      "stars": 24178,
-      "forks": 2985,
+      "stars": 24781,
+      "forks": 3090,
       "url": "https://github.com/getpaseo/paseo",
       "topics": [
         "ade",
@@ -1449,7 +1485,7 @@
       }
     },
     {
-      "id": "STARRED-59",
+      "id": "STARRED-60",
       "name": "codex-pr-review",
       "fullName": "mathisve/codex-pr-review",
       "description": "Workflow that automatically reviews your PRs",
@@ -1464,13 +1500,13 @@
       }
     },
     {
-      "id": "STARRED-60",
+      "id": "STARRED-61",
       "name": "loongsuite-pilot",
       "fullName": "alibaba/loongsuite-pilot",
       "description": "Local-first telemetry collector for AI coding agents — unified OpenTelemetry events for Claude Code, Codex, Cursor and more. Token usage, cost, traces and security audit, exported anywhere.",
       "language": "TypeScript",
-      "stars": 259,
-      "forks": 65,
+      "stars": 266,
+      "forks": 67,
       "url": "https://github.com/alibaba/loongsuite-pilot",
       "topics": [
         "ai-coding",
@@ -1499,13 +1535,13 @@
       }
     },
     {
-      "id": "STARRED-61",
+      "id": "STARRED-62",
       "name": "codex",
       "fullName": "openai/codex",
       "description": "Lightweight coding agent that runs in your terminal",
       "language": "Rust",
-      "stars": 135521,
-      "forks": 21492,
+      "stars": 136242,
+      "forks": 21615,
       "url": "https://github.com/openai/codex",
       "topics": [],
       "owner": {
@@ -1514,13 +1550,13 @@
       }
     },
     {
-      "id": "STARRED-62",
+      "id": "STARRED-63",
       "name": "httpx",
       "fullName": "encode/httpx",
       "description": "A next generation HTTP client for Python. 🦋",
       "language": "Python",
-      "stars": 15797,
-      "forks": 1949,
+      "stars": 15838,
+      "forks": 2034,
       "url": "https://github.com/encode/httpx",
       "topics": [
         "asyncio",
@@ -1534,12 +1570,12 @@
       }
     },
     {
-      "id": "STARRED-63",
+      "id": "STARRED-64",
       "name": "helix-db",
       "fullName": "HelixDB/helix-db",
       "description": "HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.",
       "language": "Rust",
-      "stars": 6296,
+      "stars": 6310,
       "forks": 402,
       "url": "https://github.com/HelixDB/helix-db",
       "topics": [
@@ -1565,13 +1601,13 @@
       }
     },
     {
-      "id": "STARRED-64",
+      "id": "STARRED-65",
       "name": "deepseek-harness",
       "fullName": "deepseek-ai/deepseek-harness",
       "description": "DeepSeek Harness: Everything is a Plugin.",
       "language": "TypeScript",
-      "stars": 282260,
-      "forks": 34949,
+      "stars": 286030,
+      "forks": 35603,
       "url": "https://github.com/deepseek-ai/deepseek-harness",
       "topics": [
         "ai-agents",
@@ -1585,13 +1621,13 @@
       }
     },
     {
-      "id": "STARRED-65",
+      "id": "STARRED-66",
       "name": "system-design-notes",
       "fullName": "liquidslr/system-design-notes",
       "description": "Notes of the book System Desgin Interview - An Insider's Guide",
       "language": "Unknown",
-      "stars": 28453,
-      "forks": 5349,
+      "stars": 29067,
+      "forks": 5452,
       "url": "https://github.com/liquidslr/system-design-notes",
       "topics": [],
       "owner": {
@@ -1600,13 +1636,13 @@
       }
     },
     {
-      "id": "STARRED-66",
+      "id": "STARRED-67",
       "name": "diagram-design",
       "fullName": "cathrynlavery/diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
-      "stars": 67613,
-      "forks": 4527,
+      "stars": 70868,
+      "forks": 4744,
       "url": "https://github.com/cathrynlavery/diagram-design",
       "topics": [
         "agent-skills",
@@ -1624,13 +1660,13 @@
       }
     },
     {
-      "id": "STARRED-67",
+      "id": "STARRED-68",
       "name": "MiniMax-H3",
       "fullName": "MiniMax-AI/MiniMax-H3",
       "description": "No description available",
       "language": "Python",
-      "stars": 11945,
-      "forks": 883,
+      "stars": 12169,
+      "forks": 913,
       "url": "https://github.com/MiniMax-AI/MiniMax-H3",
       "topics": [],
       "owner": {
@@ -1639,13 +1675,13 @@
       }
     },
     {
-      "id": "STARRED-68",
+      "id": "STARRED-69",
       "name": "magnitude",
       "fullName": "magnitudedev/magnitude",
       "description": "Open source inference engine that tunes its kernels on your hardware to find the fastest way to run each model. 2x faster than Ollama. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 7869,
-      "forks": 572,
+      "stars": 8199,
+      "forks": 587,
       "url": "https://github.com/magnitudedev/magnitude",
       "topics": [],
       "owner": {
@@ -1654,13 +1690,13 @@
       }
     },
     {
-      "id": "STARRED-69",
+      "id": "STARRED-70",
       "name": "sie",
       "fullName": "superlinked/sie",
       "description": "Open-source inference server and production cluster for all the models your agent needs.",
       "language": "Python",
-      "stars": 3521,
-      "forks": 338,
+      "stars": 3538,
+      "forks": 339,
       "url": "https://github.com/superlinked/sie",
       "topics": [
         "bge",
@@ -1690,13 +1726,13 @@
       }
     },
     {
-      "id": "STARRED-70",
+      "id": "STARRED-71",
       "name": "prime-agent",
       "fullName": "PrimeIntellect-ai/prime-agent",
       "description": "A self-improving RLM agent for coding workflows and long-running autonomous tasks.",
       "language": "Rust",
-      "stars": 22766,
-      "forks": 2528,
+      "stars": 22891,
+      "forks": 2530,
       "url": "https://github.com/PrimeIntellect-ai/prime-agent",
       "topics": [],
       "owner": {
@@ -1705,13 +1741,13 @@
       }
     },
     {
-      "id": "STARRED-71",
+      "id": "STARRED-72",
       "name": "computer",
       "fullName": "cloudflare/computer",
       "description": "Give your agent a computer 👾",
       "language": "TypeScript",
-      "stars": 9928,
-      "forks": 592,
+      "stars": 9955,
+      "forks": 596,
       "url": "https://github.com/cloudflare/computer",
       "topics": [],
       "owner": {
@@ -1720,13 +1756,13 @@
       }
     },
     {
-      "id": "STARRED-72",
+      "id": "STARRED-73",
       "name": "reverse-skill",
       "fullName": "zhaoxuya520/reverse-skill",
       "description": "Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端",
       "language": "PowerShell",
-      "stars": 44768,
-      "forks": 6680,
+      "stars": 45136,
+      "forks": 6741,
       "url": "https://github.com/zhaoxuya520/reverse-skill",
       "topics": [],
       "owner": {
@@ -1735,13 +1771,13 @@
       }
     },
     {
-      "id": "STARRED-73",
+      "id": "STARRED-74",
       "name": "unsloth",
       "fullName": "unslothai/unsloth",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 79611,
-      "forks": 7430,
+      "stars": 80080,
+      "forks": 7458,
       "url": "https://github.com/unslothai/unsloth",
       "topics": [
         "agent",
@@ -1771,13 +1807,13 @@
       }
     },
     {
-      "id": "STARRED-74",
+      "id": "STARRED-75",
       "name": "ragflow",
       "fullName": "infiniflow/ragflow",
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
-      "stars": 94249,
-      "forks": 11334,
+      "stars": 94595,
+      "forks": 11373,
       "url": "https://github.com/infiniflow/ragflow",
       "topics": [
         "agent-harness",
@@ -1803,13 +1839,13 @@
       }
     },
     {
-      "id": "STARRED-75",
+      "id": "STARRED-76",
       "name": "DSA-KIT",
       "fullName": "avinash201199/DSA-KIT",
       "description": "A curated collection of DSA resources, problem sheets, roadmaps, and tools to help you go from zero to interview-ready.",
       "language": "Unknown",
-      "stars": 724,
-      "forks": 101,
+      "stars": 729,
+      "forks": 102,
       "url": "https://github.com/avinash201199/DSA-KIT",
       "topics": [
         "algorithms",
@@ -1823,13 +1859,13 @@
       }
     },
     {
-      "id": "STARRED-76",
+      "id": "STARRED-77",
       "name": "tau",
       "fullName": "huggingface/tau",
       "description": "A Python port of Pi’s minimalist coding agent.",
       "language": "Python",
-      "stars": 3056,
-      "forks": 403,
+      "stars": 3078,
+      "forks": 409,
       "url": "https://github.com/huggingface/tau",
       "topics": [],
       "owner": {
@@ -1838,13 +1874,13 @@
       }
     },
     {
-      "id": "STARRED-77",
+      "id": "STARRED-78",
       "name": "openworker",
       "fullName": "andrewyng/openworker",
       "description": "No description available",
       "language": "Python",
-      "stars": 19389,
-      "forks": 2762,
+      "stars": 19555,
+      "forks": 2803,
       "url": "https://github.com/andrewyng/openworker",
       "topics": [],
       "owner": {
@@ -1853,13 +1889,13 @@
       }
     },
     {
-      "id": "STARRED-78",
+      "id": "STARRED-79",
       "name": "buzz",
       "fullName": "block/buzz",
       "description": "A hive mind communication platform",
       "language": "Rust",
-      "stars": 37516,
-      "forks": 4955,
+      "stars": 37697,
+      "forks": 4965,
       "url": "https://github.com/block/buzz",
       "topics": [],
       "owner": {
@@ -1868,7 +1904,7 @@
       }
     },
     {
-      "id": "STARRED-79",
+      "id": "STARRED-80",
       "name": "reeled-in",
       "fullName": "sxnnywu/reeled-in",
       "description": "neural a/b testing for short-form videos",
@@ -1883,12 +1919,12 @@
       }
     },
     {
-      "id": "STARRED-80",
+      "id": "STARRED-81",
       "name": "ai-sdk-provider",
       "fullName": "OpenRouterTeam/ai-sdk-provider",
       "description": "The OpenRouter provider for the Vercel AI SDK contains support for hundreds of models through the OpenRouter chat and completion APIs.",
       "language": "TypeScript",
-      "stars": 698,
+      "stars": 697,
       "forks": 177,
       "url": "https://github.com/OpenRouterTeam/ai-sdk-provider",
       "topics": [
@@ -1901,13 +1937,13 @@
       }
     },
     {
-      "id": "STARRED-81",
+      "id": "STARRED-82",
       "name": "grok-build",
       "fullName": "xai-org/grok-build",
       "description": "SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.",
       "language": "Rust",
-      "stars": 27784,
-      "forks": 5245,
+      "stars": 27838,
+      "forks": 5261,
       "url": "https://github.com/xai-org/grok-build",
       "topics": [],
       "owner": {
@@ -1916,13 +1952,13 @@
       }
     },
     {
-      "id": "STARRED-82",
+      "id": "STARRED-83",
       "name": "mihon",
       "fullName": "mihonapp/mihon",
       "description": "Free and open source manga reader for Android",
       "language": "Kotlin",
-      "stars": 25342,
-      "forks": 1818,
+      "stars": 25593,
+      "forks": 1846,
       "url": "https://github.com/mihonapp/mihon",
       "topics": [
         "android",
@@ -1941,13 +1977,13 @@
       }
     },
     {
-      "id": "STARRED-83",
+      "id": "STARRED-84",
       "name": "herdr",
       "fullName": "herdrdev/herdr",
       "description": "the runtime your coding agents live on",
       "language": "Rust",
-      "stars": 51370,
-      "forks": 4151,
+      "stars": 52487,
+      "forks": 4241,
       "url": "https://github.com/herdrdev/herdr",
       "topics": [
         "agent",
@@ -1975,13 +2011,13 @@
       }
     },
     {
-      "id": "STARRED-84",
+      "id": "STARRED-85",
       "name": "ai-job-search",
       "fullName": "ai-job-search-dev/ai-job-search",
       "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
       "language": "Python",
-      "stars": 72059,
-      "forks": 23186,
+      "stars": 73127,
+      "forks": 23404,
       "url": "https://github.com/ai-job-search-dev/ai-job-search",
       "topics": [
         "ai",
@@ -2003,13 +2039,13 @@
       }
     },
     {
-      "id": "STARRED-85",
+      "id": "STARRED-86",
       "name": "openwiki",
       "fullName": "langchain-ai/openwiki",
       "description": "OpenWiki is a CLI that writes and maintains agent documentation for your codebase.",
       "language": "TypeScript",
-      "stars": 17974,
-      "forks": 1326,
+      "stars": 18094,
+      "forks": 1328,
       "url": "https://github.com/langchain-ai/openwiki",
       "topics": [],
       "owner": {
@@ -2018,13 +2054,13 @@
       }
     },
     {
-      "id": "STARRED-86",
+      "id": "STARRED-87",
       "name": "sglang",
       "fullName": "sgl-project/sglang",
       "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
       "language": "Python",
-      "stars": 38943,
-      "forks": 10536,
+      "stars": 38987,
+      "forks": 10792,
       "url": "https://github.com/sgl-project/sglang",
       "topics": [
         "attention",
@@ -2052,13 +2088,13 @@
       }
     },
     {
-      "id": "STARRED-87",
+      "id": "STARRED-88",
       "name": "effective-html",
       "fullName": "plannotator/effective-html",
       "description": "Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams.",
       "language": "HTML",
-      "stars": 4187,
-      "forks": 287,
+      "stars": 4303,
+      "forks": 295,
       "url": "https://github.com/plannotator/effective-html",
       "topics": [
         "agent-skills",
@@ -2076,13 +2112,13 @@
       }
     },
     {
-      "id": "STARRED-88",
+      "id": "STARRED-89",
       "name": "container",
       "fullName": "apple/container",
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. ",
       "language": "Swift",
-      "stars": 51650,
-      "forks": 1837,
+      "stars": 52042,
+      "forks": 1846,
       "url": "https://github.com/apple/container",
       "topics": [],
       "owner": {
@@ -2091,13 +2127,13 @@
       }
     },
     {
-      "id": "STARRED-89",
+      "id": "STARRED-90",
       "name": "open-code-review",
       "fullName": "alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars": 52810,
-      "forks": 4263,
+      "stars": 55652,
+      "forks": 4604,
       "url": "https://github.com/alibaba/open-code-review",
       "topics": [
         "agent",
@@ -2113,13 +2149,13 @@
       }
     },
     {
-      "id": "STARRED-90",
+      "id": "STARRED-91",
       "name": "hiring-agent",
       "fullName": "interviewstreet/hiring-agent",
       "description": "AI agent to evaluate and score resumes.",
       "language": "Python",
-      "stars": 7350,
-      "forks": 1379,
+      "stars": 7358,
+      "forks": 1370,
       "url": "https://github.com/interviewstreet/hiring-agent",
       "topics": [],
       "owner": {
@@ -2128,13 +2164,13 @@
       }
     },
     {
-      "id": "STARRED-91",
+      "id": "STARRED-92",
       "name": "ian-xiaohei-illustrations",
       "fullName": "helloianneo/ian-xiaohei-illustrations",
       "description": "中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill",
       "language": "Unknown",
-      "stars": 13237,
-      "forks": 1509,
+      "stars": 13330,
+      "forks": 1517,
       "url": "https://github.com/helloianneo/ian-xiaohei-illustrations",
       "topics": [
         "ai-agent",
@@ -2151,13 +2187,13 @@
       }
     },
     {
-      "id": "STARRED-92",
+      "id": "STARRED-93",
       "name": "pi",
       "fullName": "earendil-works/pi",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
-      "stars": 122337,
-      "forks": 15782,
+      "stars": 123508,
+      "forks": 15956,
       "url": "https://github.com/earendil-works/pi",
       "topics": [],
       "owner": {
@@ -2166,13 +2202,13 @@
       }
     },
     {
-      "id": "STARRED-93",
+      "id": "STARRED-94",
       "name": "app",
       "fullName": "github/app",
       "description": "The GitHub Copilot app is an agent-native desktop experience for finding, running, steering, and landing software work across your GitHub repositories.",
       "language": "Unknown",
-      "stars": 2303,
-      "forks": 207,
+      "stars": 2338,
+      "forks": 211,
       "url": "https://github.com/github/app",
       "topics": [],
       "owner": {
@@ -2181,12 +2217,12 @@
       }
     },
     {
-      "id": "STARRED-94",
+      "id": "STARRED-95",
       "name": "macos-app-skills",
       "fullName": "fayazara/macos-app-skills",
       "description": "AI coding agent skills for building, shipping, and maintaining native macOS apps",
       "language": "Swift",
-      "stars": 694,
+      "stars": 696,
       "forks": 16,
       "url": "https://github.com/fayazara/macos-app-skills",
       "topics": [],
@@ -2196,7 +2232,7 @@
       }
     },
     {
-      "id": "STARRED-95",
+      "id": "STARRED-96",
       "name": "unmute-dictation",
       "fullName": "arpitpatel25/unmute-dictation",
       "description": "Fast, local, bring-your-own-Groq-key voice dictation for macOS",
@@ -2211,13 +2247,13 @@
       }
     },
     {
-      "id": "STARRED-96",
+      "id": "STARRED-97",
       "name": "headroom",
       "fullName": "headroomlabs-ai/headroom",
       "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
       "language": "Python",
-      "stars": 79829,
-      "forks": 6255,
+      "stars": 80654,
+      "forks": 6322,
       "url": "https://github.com/headroomlabs-ai/headroom",
       "topics": [
         "agent",
@@ -2247,13 +2283,13 @@
       }
     },
     {
-      "id": "STARRED-97",
+      "id": "STARRED-98",
       "name": "ai-engineering-from-scratch",
       "fullName": "rohitg00/ai-engineering-from-scratch",
       "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
       "language": "Python",
-      "stars": 79138,
-      "forks": 14115,
+      "stars": 79938,
+      "forks": 14295,
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "topics": [
         "agents",
@@ -2283,13 +2319,13 @@
       }
     },
     {
-      "id": "STARRED-98",
+      "id": "STARRED-99",
       "name": "system-design-academy",
       "fullName": "systemdesign42/system-design-academy",
       "description": "If you want to become good at AI engineering & system design, join this newsletter 👇",
       "language": "Unknown",
-      "stars": 29536,
-      "forks": 3852,
+      "stars": 29835,
+      "forks": 3906,
       "url": "https://github.com/systemdesign42/system-design-academy",
       "topics": [
         "computer-science",
@@ -2309,13 +2345,13 @@
       }
     },
     {
-      "id": "STARRED-99",
+      "id": "STARRED-100",
       "name": "hermes-webui",
       "fullName": "nesquena/hermes-webui",
       "description": "Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!",
       "language": "Python",
-      "stars": 19541,
-      "forks": 2837,
+      "stars": 19616,
+      "forks": 2861,
       "url": "https://github.com/nesquena/hermes-webui",
       "topics": [
         "agent",
@@ -2327,21 +2363,6 @@
       "owner": {
         "login": "nesquena",
         "avatarUrl": "https://avatars.githubusercontent.com/u/6511?v=4"
-      }
-    },
-    {
-      "id": "STARRED-100",
-      "name": "odysseus",
-      "fullName": "odysseus-dev/odysseus",
-      "description": "Self-hosted AI workspace. ",
-      "language": "Python",
-      "stars": 95709,
-      "forks": 1999,
-      "url": "https://github.com/odysseus-dev/odysseus",
-      "topics": [],
-      "owner": {
-        "login": "odysseus-dev",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/305418735?v=4"
       }
     }
   ]
